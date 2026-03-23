@@ -1,0 +1,8 @@
+playwright
+beautifulsoup4
+lxml
+requests
+tldextract
+python-dotenv
+tenacity
+pydantic
